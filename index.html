@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TopMarine Logistics</title>
+  <style>
+    body{margin:0;font-family:Arial, sans-serif;background:#0f172a;color:#fff}
+    header{display:flex;justify-content:space-between;padding:20px;background:#020617}
+    header h1{margin:0}
+    nav a{color:#fff;margin:0 10px;text-decoration:none}
+    .hero{padding:80px 20px;text-align:center;background:linear-gradient(135deg,#1e293b,#020617)}
+    .hero h2{font-size:40px;margin-bottom:10px}
+    .hero p{color:#94a3b8}
+    .btn{background:#22c55e;color:#000;padding:12px 20px;border:none;border-radius:8px;cursor:pointer;margin-top:20px}
+    .section{padding:50px 20px;text-align:center}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+    .card{background:#1e293b;padding:20px;border-radius:10px}
+    .contact input,.contact textarea{width:100%;padding:10px;margin:10px 0;border:none;border-radius:5px}
+    footer{text-align:center;padding:20px;background:#020617;color:#94a3b8}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TopMarine</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Global Logistics & Shipping Solutions</h2>
+  <p>Fast, reliable, and efficient clearing & forwarding services worldwide.</p>
+  <button class="btn">Get Started</button>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">Clearing & Forwarding</div>
+    <div class="card">Global Shipping</div>
+    <div class="card">Sourcing & Procurement</div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <h2>Contact Us</h2>
+  <input type="text" placeholder="Your Name" />
+  <input type="email" placeholder="Your Email" />
+  <textarea placeholder="Your Message"></textarea>
+  <button class="btn">Send Message</button>
+</section>
+
+<footer>
+  © 2026 TopMarine Logistics. All rights reserved.
+</footer>
+
+</body>
+</html>
